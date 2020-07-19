@@ -8,4 +8,5 @@
 |[1주차](https://github.com/dnd-mentee-3rd/dnd-mentee-3rd-5-docs/wiki/1st-Lab)|팀장선정, 아이디어 선정, 기획서 작성, 요구사항 정리|
 
 ***
-WIKI 작성 : 팀원 개발자 당현아
+
+<p align="right">WIKI 작성 : 팀원 개발자 당현아</p>
