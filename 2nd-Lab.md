@@ -1,4 +1,4 @@
-### Lab Contents ([2nd Lab PDF File - not yet](https://drive.google.com/file/d/1mUgU0sNEOpX2fBuxcHcEtz1ChhEoFjDe/view?usp=sharing))
+### Lab Contents ([2nd Lab PDF File](https://drive.google.com/file/d/1oonmz1hLHKsNS8jXK4GiNzwVygXL2Ur0/view?usp=sharing))
 
 ##### Developer
 - [x] 기술 스택 선정
